@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-11-28T20:21:46.546Z",
-  "calendarThrough": "2026-11-28",
+  "syncedAt": "2026-11-29T07:43:35.755Z",
+  "calendarThrough": "2026-11-29",
   "publicRepositories": 6,
   "followers": 1,
   "stars": 0,
@@ -12,10 +12,6 @@
   "activeDays": 14,
   "longestStreak": 3,
   "days": [
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1471,13 +1467,13 @@
     {
       "date": "2026-11-28",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ],
   "history": [
-    {
-      "date": "2026-11-01",
-      "count": 0
-    },
     {
       "date": "2026-11-02",
       "count": 0
@@ -1585,21 +1581,25 @@
     {
       "date": "2026-11-28",
       "count": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ],
   "weekly": [
     0,
     0,
     0,
-    8,
-    37,
-    4,
+    13,
+    36,
+    1,
+    1,
+    0,
+    11,
+    31,
     2,
-    0,
-    0,
-    42,
-    0,
-    2
+    0
   ],
   "languages": [
     {
