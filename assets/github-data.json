@@ -2,20 +2,16 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-12-10T23:11:13.812Z",
-  "calendarThrough": "2026-12-10",
-  "publicRepositories": 6,
+  "syncedAt": "2026-12-11T15:26:34.307Z",
+  "calendarThrough": "2026-12-11",
+  "publicRepositories": 7,
   "followers": 1,
   "stars": 0,
-  "contributions": 95,
-  "publicCommits": 89,
-  "activeDays": 14,
+  "contributions": 98,
+  "publicCommits": 91,
+  "activeDays": 15,
   "longestStreak": 3,
   "days": [
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
     {
       "date": "2025-12-12",
       "count": 0
@@ -1471,13 +1467,13 @@
     {
       "date": "2026-12-10",
       "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3
     }
   ],
   "history": [
-    {
-      "date": "2026-11-13",
-      "count": 0
-    },
     {
       "date": "2026-11-14",
       "count": 0
@@ -1585,85 +1581,106 @@
     {
       "date": "2026-12-10",
       "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3
     }
   ],
   "weekly": [
     0,
     5,
-    8,
-    36,
-    1,
-    1,
+    9,
+    35,
+    2,
+    0,
     0,
     42,
     0,
     2,
     0,
-    0
+    3
   ],
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 1576397,
-      "percentage": 40.722
+      "percentage": 37.332
     },
     {
       "name": "Python",
-      "bytes": 1068073,
-      "percentage": 27.591
+      "bytes": 1070899,
+      "percentage": 25.361
     },
     {
       "name": "JavaScript",
       "bytes": 564928,
-      "percentage": 14.593
+      "percentage": 13.379
+    },
+    {
+      "name": "C++",
+      "bytes": 345887,
+      "percentage": 8.191
     },
     {
       "name": "Lua",
       "bytes": 208916,
-      "percentage": 5.397
+      "percentage": 4.948
     },
     {
       "name": "Luau",
       "bytes": 139543,
-      "percentage": 3.605
+      "percentage": 3.305
     },
     {
       "name": "Kotlin",
       "bytes": 116549,
-      "percentage": 3.011
+      "percentage": 2.76
     },
     {
       "name": "PowerShell",
       "bytes": 71912,
-      "percentage": 1.858
+      "percentage": 1.703
     },
     {
       "name": "CSS",
       "bytes": 57886,
-      "percentage": 1.495
+      "percentage": 1.371
     },
     {
       "name": "HTML",
       "bytes": 48398,
-      "percentage": 1.25
+      "percentage": 1.146
     },
     {
       "name": "C",
       "bytes": 14192,
-      "percentage": 0.367
+      "percentage": 0.336
     },
     {
       "name": "Shell",
       "bytes": 3862,
-      "percentage": 0.1
+      "percentage": 0.091
+    },
+    {
+      "name": "CMake",
+      "bytes": 2749,
+      "percentage": 0.065
     },
     {
       "name": "Batchfile",
       "bytes": 485,
-      "percentage": 0.013
+      "percentage": 0.011
     }
   ],
   "projects": [
+    {
+      "name": "PocketGame",
+      "url": "https://github.com/MatyanKass/PocketGame",
+      "description": "",
+      "language": "C++",
+      "pushedAt": "2026-12-11T05:52:05Z"
+    },
     {
       "name": "ModulAI",
       "url": "https://github.com/MatyanKass/ModulAI",
@@ -1677,13 +1694,6 @@
       "description": "",
       "language": "TypeScript",
       "pushedAt": "2026-11-11T22:40:51Z"
-    },
-    {
-      "name": "Nemulator",
-      "url": "https://github.com/MatyanKass/Nemulator",
-      "description": "",
-      "language": "Kotlin",
-      "pushedAt": "2026-10-23T10:05:55Z"
     }
   ],
   "sourceUrls": [
