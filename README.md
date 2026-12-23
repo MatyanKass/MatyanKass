@@ -44,8 +44,8 @@
 <!-- RECENT-WORK:START -->
 <p align="center">
   <b>Recent public work</b><br />
-  <a href="https://github.com/MatyanKass/D3Graphics">D3Graphics</a> — D3 Graphics: light and rendering engine of the D3 family. Physical sky, sun shadows, area lights, PBR, real-time and offline rendering on Vulkan 1.1 (phones to PC).<br />
   <a href="https://github.com/MatyanKass/D3Physics">D3Physics</a> — D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).<br />
+  <a href="https://github.com/MatyanKass/D3Graphics">D3Graphics</a> — D3 Graphics: light and rendering engine of the D3 family. Physical sky, sun shadows, area lights, PBR, real-time and offline rendering on Vulkan 1.1 (phones to PC).<br />
   <a href="https://github.com/MatyanKass/D3Engine">D3Engine</a> — Kinex (D3 Engine): a game engine where a human and an AI agent are equal users. Every action is one command in a registry that generates the MCP tools, Luau/JS API and editor butto<br />
 </p>
 <!-- RECENT-WORK:END -->

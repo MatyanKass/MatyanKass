@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-12-23T06:17:53.682Z",
+  "syncedAt": "2026-12-23T14:05:39.725Z",
   "calendarThrough": "2026-12-23",
   "publicRepositories": 12,
   "followers": 1,
@@ -1603,95 +1603,100 @@
   ],
   "languages": [
     {
+      "name": "C++",
+      "bytes": 4265538,
+      "percentage": 45.855
+    },
+    {
       "name": "TypeScript",
       "bytes": 1576397,
-      "percentage": 29.778
+      "percentage": 16.946
     },
     {
       "name": "Python",
-      "bytes": 1123107,
-      "percentage": 21.215
+      "bytes": 1151939,
+      "percentage": 12.383
     },
     {
       "name": "JavaScript",
       "bytes": 869780,
-      "percentage": 16.43
+      "percentage": 9.35
     },
     {
       "name": "Java",
       "bytes": 621519,
-      "percentage": 11.74
-    },
-    {
-      "name": "C++",
-      "bytes": 345887,
-      "percentage": 6.534
+      "percentage": 6.681
     },
     {
       "name": "Lua",
       "bytes": 208916,
-      "percentage": 3.946
+      "percentage": 2.246
     },
     {
       "name": "Luau",
       "bytes": 139543,
-      "percentage": 2.636
+      "percentage": 1.5
     },
     {
       "name": "HTML",
       "bytes": 132178,
-      "percentage": 2.497
+      "percentage": 1.421
     },
     {
       "name": "Kotlin",
       "bytes": 116549,
-      "percentage": 2.202
+      "percentage": 1.253
     },
     {
       "name": "PowerShell",
       "bytes": 71912,
-      "percentage": 1.358
+      "percentage": 0.773
     },
     {
       "name": "CSS",
       "bytes": 66730,
-      "percentage": 1.261
+      "percentage": 0.717
     },
     {
       "name": "C",
-      "bytes": 14192,
-      "percentage": 0.268
+      "bytes": 49722,
+      "percentage": 0.535
     },
     {
-      "name": "Shell",
-      "bytes": 3862,
-      "percentage": 0.073
+      "name": "GLSL",
+      "bytes": 14756,
+      "percentage": 0.159
     },
     {
       "name": "CMake",
-      "bytes": 2749,
-      "percentage": 0.052
+      "bytes": 8478,
+      "percentage": 0.091
+    },
+    {
+      "name": "Shell",
+      "bytes": 7829,
+      "percentage": 0.084
     },
     {
       "name": "Batchfile",
       "bytes": 485,
-      "percentage": 0.009
+      "percentage": 0.005
     }
   ],
   "projects": [
+    {
+      "name": "D3Physics",
+      "url": "https://github.com/MatyanKass/D3Physics",
+      "description": "D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).",
+      "language": "C++",
+      "pushedAt": "2026-12-23T10:49:52Z"
+    },
     {
       "name": "D3Graphics",
       "url": "https://github.com/MatyanKass/D3Graphics",
       "description": "D3 Graphics: light and rendering engine of the D3 family. Physical sky, sun shadows, area lights, PBR, real-time and offline rendering on Vulkan 1.1 (phones to PC).",
       "language": null,
-      "pushedAt": "2026-12-22T20:24:03Z"
-    },
-    {
-      "name": "D3Physics",
-      "url": "https://github.com/MatyanKass/D3Physics",
-      "description": "D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).",
-      "language": null,
-      "pushedAt": "2026-12-22T20:23:59Z"
+      "pushedAt": "2026-12-23T10:45:02Z"
     },
     {
       "name": "D3Engine",
