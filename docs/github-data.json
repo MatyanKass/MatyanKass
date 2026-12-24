@@ -2,20 +2,16 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-12-23T23:17:07.075Z",
-  "calendarThrough": "2026-12-23",
+  "syncedAt": "2026-12-24T06:26:08.786Z",
+  "calendarThrough": "2026-12-24",
   "publicRepositories": 12,
   "followers": 1,
   "stars": 0,
-  "contributions": 174,
-  "publicCommits": 164,
-  "activeDays": 27,
+  "contributions": 252,
+  "publicCommits": 242,
+  "activeDays": 28,
   "longestStreak": 4,
   "days": [
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
     {
       "date": "2025-12-25",
       "count": 0
@@ -1386,11 +1382,11 @@
     },
     {
       "date": "2026-12-02",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-03",
-      "count": 7
+      "count": 52
     },
     {
       "date": "2026-12-04",
@@ -1422,11 +1418,11 @@
     },
     {
       "date": "2026-12-11",
-      "count": 3
+      "count": 26
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 7
     },
     {
       "date": "2026-12-13",
@@ -1458,7 +1454,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 7
+      "count": 9
     },
     {
       "date": "2026-12-21",
@@ -1471,13 +1467,13 @@
     {
       "date": "2026-12-23",
       "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
     }
   ],
   "history": [
-    {
-      "date": "2026-11-26",
-      "count": 0
-    },
     {
       "date": "2026-11-27",
       "count": 0
@@ -1500,11 +1496,11 @@
     },
     {
       "date": "2026-12-02",
-      "count": 23
+      "count": 24
     },
     {
       "date": "2026-12-03",
-      "count": 7
+      "count": 52
     },
     {
       "date": "2026-12-04",
@@ -1536,11 +1532,11 @@
     },
     {
       "date": "2026-12-11",
-      "count": 3
+      "count": 26
     },
     {
       "date": "2026-12-12",
-      "count": 0
+      "count": 7
     },
     {
       "date": "2026-12-13",
@@ -1572,7 +1568,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 7
+      "count": 9
     },
     {
       "date": "2026-12-21",
@@ -1585,102 +1581,111 @@
     {
       "date": "2026-12-23",
       "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
     }
   ],
   "weekly": [
-    11,
+    8,
     36,
     1,
     1,
     0,
-    36,
-    6,
+    42,
+    0,
     5,
-    23,
-    10,
+    76,
     3,
-    8
+    33,
+    10
   ],
   "languages": [
     {
       "name": "C++",
-      "bytes": 4265538,
-      "percentage": 45.855
+      "bytes": 6541400,
+      "percentage": 54.117
     },
     {
       "name": "TypeScript",
       "bytes": 1576397,
-      "percentage": 16.946
+      "percentage": 13.041
     },
     {
       "name": "Python",
-      "bytes": 1151939,
-      "percentage": 12.383
+      "bytes": 1167415,
+      "percentage": 9.658
     },
     {
       "name": "JavaScript",
-      "bytes": 869780,
-      "percentage": 9.35
+      "bytes": 872558,
+      "percentage": 7.219
     },
     {
       "name": "Java",
-      "bytes": 621519,
-      "percentage": 6.681
+      "bytes": 870615,
+      "percentage": 7.203
     },
     {
       "name": "Lua",
       "bytes": 208916,
-      "percentage": 2.246
+      "percentage": 1.728
+    },
+    {
+      "name": "GLSL",
+      "bytes": 169161,
+      "percentage": 1.399
     },
     {
       "name": "Luau",
-      "bytes": 139543,
-      "percentage": 1.5
+      "bytes": 142335,
+      "percentage": 1.178
     },
     {
       "name": "HTML",
       "bytes": 132178,
-      "percentage": 1.421
+      "percentage": 1.094
     },
     {
       "name": "Kotlin",
       "bytes": 116549,
-      "percentage": 1.253
+      "percentage": 0.964
     },
     {
       "name": "PowerShell",
       "bytes": 71912,
-      "percentage": 0.773
+      "percentage": 0.595
     },
     {
       "name": "CSS",
       "bytes": 66730,
-      "percentage": 0.717
+      "percentage": 0.552
     },
     {
       "name": "C",
-      "bytes": 49722,
-      "percentage": 0.535
-    },
-    {
-      "name": "GLSL",
-      "bytes": 14756,
-      "percentage": 0.159
+      "bytes": 49965,
+      "percentage": 0.413
     },
     {
       "name": "CMake",
-      "bytes": 8478,
-      "percentage": 0.091
+      "bytes": 49018,
+      "percentage": 0.406
+    },
+    {
+      "name": "NASL",
+      "bytes": 35335,
+      "percentage": 0.292
     },
     {
       "name": "Shell",
-      "bytes": 7829,
-      "percentage": 0.084
+      "bytes": 12225,
+      "percentage": 0.101
     },
     {
       "name": "Batchfile",
-      "bytes": 485,
-      "percentage": 0.005
+      "bytes": 4854,
+      "percentage": 0.04
     }
   ],
   "projects": [
@@ -1689,21 +1694,21 @@
       "url": "https://github.com/MatyanKass/D3Physics",
       "description": "D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).",
       "language": "C++",
-      "pushedAt": "2026-12-23T10:49:52Z"
+      "pushedAt": "2026-12-24T05:23:04Z"
     },
     {
       "name": "D3Graphics",
       "url": "https://github.com/MatyanKass/D3Graphics",
       "description": "D3 Graphics: light and rendering engine of the D3 family. Physical sky, sun shadows, area lights, PBR, real-time and offline rendering on Vulkan 1.1 (phones to PC).",
-      "language": null,
-      "pushedAt": "2026-12-23T10:45:02Z"
+      "language": "C++",
+      "pushedAt": "2026-12-24T05:22:43Z"
     },
     {
       "name": "D3Engine",
       "url": "https://github.com/MatyanKass/D3Engine",
       "description": "Kinex (D3 Engine): a game engine where a human and an AI agent are equal users. Every action is one command in a registry that generates the MCP tools, Luau/JS API and editor buttons. Code is on branch feat/kinex-0.1.",
-      "language": "HTML",
-      "pushedAt": "2026-12-22T16:39:55Z"
+      "language": "C++",
+      "pushedAt": "2026-12-24T05:08:48Z"
     }
   ],
   "sourceUrls": [
