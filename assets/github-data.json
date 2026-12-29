@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-12-28T22:46:22.300Z",
-  "calendarThrough": "2026-12-28",
+  "syncedAt": "2026-12-29T07:27:20.126Z",
+  "calendarThrough": "2026-12-29",
   "publicRepositories": 12,
   "followers": 1,
   "stars": 0,
@@ -12,10 +12,6 @@
   "activeDays": 28,
   "longestStreak": 4,
   "days": [
-    {
-      "date": "2025-12-29",
-      "count": 0
-    },
     {
       "date": "2025-12-30",
       "count": 0
@@ -1471,13 +1467,13 @@
     {
       "date": "2026-12-28",
       "count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0
     }
   ],
   "history": [
-    {
-      "date": "2026-12-01",
-      "count": 0
-    },
     {
       "date": "2026-12-02",
       "count": 24
@@ -1585,6 +1581,10 @@
     {
       "date": "2026-12-28",
       "count": 0
+    },
+    {
+      "date": "2026-12-29",
+      "count": 0
     }
   ],
   "weekly": [
@@ -1594,8 +1594,8 @@
     0,
     23,
     19,
-    4,
-    1,
+    5,
+    0,
     76,
     36,
     10,
@@ -1604,58 +1604,58 @@
   "languages": [
     {
       "name": "C++",
-      "bytes": 7756269,
-      "percentage": 58.151
+      "bytes": 7774634,
+      "percentage": 58.208
     },
     {
       "name": "TypeScript",
       "bytes": 1576397,
-      "percentage": 11.819
+      "percentage": 11.802
     },
     {
       "name": "Python",
       "bytes": 1172697,
-      "percentage": 8.792
+      "percentage": 8.78
     },
     {
       "name": "JavaScript",
       "bytes": 873506,
-      "percentage": 6.549
+      "percentage": 6.54
     },
     {
       "name": "Java",
       "bytes": 872846,
-      "percentage": 6.544
+      "percentage": 6.535
     },
     {
       "name": "Lua",
       "bytes": 208916,
-      "percentage": 1.566
+      "percentage": 1.564
     },
     {
       "name": "GLSL",
       "bytes": 179913,
-      "percentage": 1.349
+      "percentage": 1.347
     },
     {
       "name": "Luau",
       "bytes": 142335,
-      "percentage": 1.067
+      "percentage": 1.066
     },
     {
       "name": "HTML",
       "bytes": 132178,
-      "percentage": 0.991
+      "percentage": 0.99
     },
     {
       "name": "Kotlin",
       "bytes": 116549,
-      "percentage": 0.874
+      "percentage": 0.873
     },
     {
       "name": "PowerShell",
       "bytes": 71912,
-      "percentage": 0.539
+      "percentage": 0.538
     },
     {
       "name": "CSS",
@@ -1670,7 +1670,7 @@
     {
       "name": "CMake",
       "bytes": 50390,
-      "percentage": 0.378
+      "percentage": 0.377
     },
     {
       "name": "NASL",
@@ -1694,7 +1694,7 @@
       "url": "https://github.com/MatyanKass/D3Physics",
       "description": "D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).",
       "language": "C++",
-      "pushedAt": "2026-12-28T21:10:25Z"
+      "pushedAt": "2026-12-29T02:07:39Z"
     },
     {
       "name": "D3Graphics",
