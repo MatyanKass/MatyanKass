@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-12-29T07:27:20.126Z",
+  "syncedAt": "2026-12-29T20:12:11.147Z",
   "calendarThrough": "2026-12-29",
   "publicRepositories": 12,
   "followers": 1,
@@ -1604,28 +1604,28 @@
   "languages": [
     {
       "name": "C++",
-      "bytes": 7774634,
-      "percentage": 58.208
+      "bytes": 7777015,
+      "percentage": 58.216
     },
     {
       "name": "TypeScript",
       "bytes": 1576397,
-      "percentage": 11.802
+      "percentage": 11.8
     },
     {
       "name": "Python",
       "bytes": 1172697,
-      "percentage": 8.78
+      "percentage": 8.778
     },
     {
       "name": "JavaScript",
       "bytes": 873506,
-      "percentage": 6.54
+      "percentage": 6.539
     },
     {
       "name": "Java",
       "bytes": 872846,
-      "percentage": 6.535
+      "percentage": 6.534
     },
     {
       "name": "Lua",
@@ -1640,17 +1640,17 @@
     {
       "name": "Luau",
       "bytes": 142335,
-      "percentage": 1.066
+      "percentage": 1.065
     },
     {
       "name": "HTML",
       "bytes": 132178,
-      "percentage": 0.99
+      "percentage": 0.989
     },
     {
       "name": "Kotlin",
       "bytes": 116549,
-      "percentage": 0.873
+      "percentage": 0.872
     },
     {
       "name": "PowerShell",
@@ -1665,7 +1665,7 @@
     {
       "name": "C",
       "bytes": 60716,
-      "percentage": 0.455
+      "percentage": 0.454
     },
     {
       "name": "CMake",
@@ -1694,7 +1694,7 @@
       "url": "https://github.com/MatyanKass/D3Physics",
       "description": "D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).",
       "language": "C++",
-      "pushedAt": "2026-12-29T02:07:39Z"
+      "pushedAt": "2026-12-29T13:32:59Z"
     },
     {
       "name": "D3Graphics",
