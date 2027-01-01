@@ -2,20 +2,16 @@
   "schemaVersion": 1,
   "login": "MatyanKass",
   "scope": "public",
-  "syncedAt": "2026-12-31T19:59:59.974Z",
-  "calendarThrough": "2026-12-31",
+  "syncedAt": "2027-01-01T07:19:08.631Z",
+  "calendarThrough": "2027-01-01",
   "publicRepositories": 12,
   "followers": 1,
   "stars": 0,
-  "contributions": 252,
-  "publicCommits": 242,
-  "activeDays": 28,
+  "contributions": 253,
+  "publicCommits": 243,
+  "activeDays": 29,
   "longestStreak": 4,
   "days": [
-    {
-      "date": "2026-01-01",
-      "count": 0
-    },
     {
       "date": "2026-01-02",
       "count": 0
@@ -1470,14 +1466,14 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
   "history": [
-    {
-      "date": "2026-12-04",
-      "count": 0
-    },
     {
       "date": "2026-12-05",
       "count": 0
@@ -1584,22 +1580,26 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ],
   "weekly": [
-    36,
-    1,
-    1,
+    35,
+    2,
+    0,
     0,
     42,
     0,
     5,
     76,
-    3,
-    33,
+    29,
+    7,
     10,
-    0
+    1
   ],
   "languages": [
     {
@@ -1690,6 +1690,13 @@
   ],
   "projects": [
     {
+      "name": "RoLink",
+      "url": "https://github.com/MatyanKass/RoLink",
+      "description": "",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T20:41:22Z"
+    },
+    {
       "name": "D3Physics",
       "url": "https://github.com/MatyanKass/D3Physics",
       "description": "D3 Physics: universal physics engine of the D3 family and the default physics backend for Kinex. Design stage (plan only).",
@@ -1702,13 +1709,6 @@
       "description": "D3 Graphics: light and rendering engine of the D3 family. Physical sky, sun shadows, area lights, PBR, real-time and offline rendering on Vulkan 1.1 (phones to PC).",
       "language": "C++",
       "pushedAt": "2026-12-26T17:35:33Z"
-    },
-    {
-      "name": "D3Engine",
-      "url": "https://github.com/MatyanKass/D3Engine",
-      "description": "Kinex (D3 Engine): a game engine where a human and an AI agent are equal users. Every action is one command in a registry that generates the MCP tools, Luau/JS API and editor buttons. Code is on branch feat/kinex-0.1.",
-      "language": "C++",
-      "pushedAt": "2026-12-24T05:08:48Z"
     }
   ],
   "sourceUrls": [
